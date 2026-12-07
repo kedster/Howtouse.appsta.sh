@@ -2,6 +2,12 @@
 
 A comprehensive blog and learning resource for mastering appsta.sh and maximizing your ROI. This site includes articles, video walkthroughs, image galleries, and expert tips to help you get the most out of appsta.sh.
 
+## Add a project
+
+In AppSta.sh, open **Create New Project** and enter a name. The remaining fields are optional. Add a site or repository URL if you want a link on the project card.
+
+<img src="docs/images/appsta-create-project.png" alt="Blank AppSta.sh Create New Project form" width="380">
+
 ## Features
 
 - 📚 **In-Depth Articles**: Comprehensive guides covering every aspect of appsta.sh
